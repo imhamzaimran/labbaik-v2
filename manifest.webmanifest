@@ -1,0 +1,17 @@
+{
+  "name": "Labbaik",
+  "short_name": "Labbaik",
+  "description": "Tasbeeh counter, Qur'an with Sheikh As-Sudais, daily adhkar, duas and an Umrah guide. Works offline.",
+  "id": "./",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0A0908",
+  "theme_color": "#0A0908",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
